@@ -33,6 +33,7 @@ Tools that use AI to grow your X audience automatically.
 
 - **[Buffer](https://buffer.com)** — Multi-platform scheduling with X support. Clean interface, analytics included.
 - **[Hootsuite](https://hootsuite.com)** — Enterprise social media scheduling. X, LinkedIn, Instagram in one dashboard.
+- **[Overdrive Lab Agent](https://overdrivelab.com/agents)** — Draft, review, and schedule X posts from compatible AI apps through a hosted MCP connector.
 - **[TweetHunter](https://tweethunter.io)** — X-native scheduling, inspiration library, thread composer.
 - **[Hypefury](https://hypefury.com)** — Auto-plug, auto-retweet evergreen posts, engagement pods.
 - **[Typefully](https://typefully.com)** — Distraction-free thread writing and scheduling.
