@@ -48,6 +48,7 @@ Tools that use AI to grow your X audience automatically.
 - **[X Analytics](https://analytics.twitter.com)** — Native analytics. Impressions, engagement, follower growth.
 - **[Shield](https://shieldapp.ai)** — Personal X analytics dashboard with profile-level insights.
 - **[Agorapulse](https://www.agorapulse.com)** — Social inbox, reporting, and competitor analysis.
+- **[xdeCocoon](https://xdecocoon.com/en/)** — Compare daily changes in bookmarks and views for long-form X Articles by topic.
 
 ---
 
