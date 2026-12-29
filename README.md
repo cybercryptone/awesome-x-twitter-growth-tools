@@ -64,6 +64,7 @@ Tools that use AI to grow your X audience automatically.
 - **[Audiense](https://audiense.com)** — Deep audience segmentation and persona analysis for X.
 - **[Followerwonk](https://followerwonk.com)** — Search X bios, compare audiences, analyze followers.
 - **[SparkToro](https://sparktoro.com)** — Audience intelligence — where do your ideal followers spend time?
+- **[Starvein](https://starvein.io)** — Starvein brings the LinkedIn Sales Navigator workflow to X so you can find leads using our database, API, MCP or a CSV from your CRM.
 
 ---
 
